@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A little quiet, room to think, and your first coffee on us. Discover After Hours Café and claim your first-booking coffee offer.">
+  <meta name="theme-color" content="#241b17">
+  <title>After Hours Café | Your first coffee is on us</title>
+  <link rel="icon" href="assets/moon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="After Hours Café home"><img src="assets/moon.svg" width="28" height="28" alt="">after hours</a>
+      <a class="button button-small" href="#claim">Get my free coffee <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A late-night café for curious minds</p>
+          <h1 id="hero-title">Stay a<br>little later.</h1>
+          <p class="hero-description">Good coffee. A little quiet. Room to think.<br>Your favourite corner, long after the sun goes down.</p>
+          <p class="offer-line">Your first coffee? On us.</p>
+          <p class="offer-description">Claim a free coffee with your first study-space booking during our welcome week.</p>
+          <a class="button" href="#claim">Get my free coffee <span aria-hidden="true">↗</span></a>
+          <p class="small-note">Just your email. No payment. No booking required today.</p>
+          <p class="opening-hours"><img src="assets/clock.svg" width="20" height="20" alt="">Every day · 4 PM – 2 AM</p>
+        </div>
+        <figure class="hero-image">
+          <img src="assets/cafe.png" width="648" height="555" alt="A warmly lit café at night, with a book and coffee on a wooden table by the window" fetchpriority="high">
+          <figcaption class="eyebrow">Lights low. Ideas on.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="benefits" aria-label="Your evening essentials">
+      <div class="container benefits-grid">
+        <div class="benefit"><img src="assets/wifi.svg" width="28" height="28" alt=""><p><strong>Stay connected</strong><span>Fast, free Wi-Fi</span></p></div>
+        <div class="benefit"><img src="assets/plug.svg" width="28" height="28" alt=""><p><strong>Settle in</strong><span>Outlets at every desk</span></p></div>
+        <div class="benefit"><img src="assets/cup.svg" width="28" height="28" alt=""><p><strong>Sip something good</strong><span>Coffee, tea &amp; late bites</span></p></div>
+        <div class="benefit"><img src="assets/hours.svg" width="28" height="28" alt=""><p><strong>Keep your rhythm</strong><span>Open until 2 AM</span></p></div>
+      </div>
+    </section>
+    <section class="space section-padding" aria-labelledby="space-title">
+      <div class="container">
+        <p class="eyebrow">01 / Find your corner</p>
+        <div class="section-intro">
+          <h2 id="space-title">A space for every<br>kind of evening.</h2>
+          <p>A chapter to finish. A project to start. Or a conversation worth staying for. Make yourself at home.</p>
+        </div>
+        <div class="space-grid">
+          <article class="space-card"><div class="card-top"><img src="assets/desk.svg" width="34" height="34" alt=""><span>01</span></div><h3>The solo nook</h3><p>For deep focus, a good book, and finally finishing that last paragraph.</p><p class="card-detail">1 person · Individual desk</p></article>
+          <article class="space-card"><div class="card-top"><img src="assets/group.svg" width="34" height="34" alt=""><span>02</span></div><h3>The shared table</h3><p>Spread out your notes. Trade ideas. Bring your favourite collaborators.</p><p class="card-detail">2–6 people · Group table</p></article>
+          <article class="space-card"><div class="card-top"><img src="assets/quiet.svg" width="34" height="34" alt=""><span>03</span></div><h3>The quiet corner</h3><p>A softer seat and a slower pace, tucked away from the café buzz.</p><p class="card-detail">1–2 people · Low-noise zone</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="claim section-padding" id="claim" aria-labelledby="claim-title">
+      <div class="container claim-grid">
+        <div class="claim-copy">
+          <p class="eyebrow">02 / A little welcome, on us</p>
+          <h2 id="claim-title">Your next good evening.<br>Your first free coffee.</h2>
+          <p>Make some room for yourself. Leave your email to claim a coffee with your first study-space booking.</p>
+          <img class="coffee-image" src="assets/coffee.png" width="530" height="310" loading="lazy" alt="A latte with leaf-shaped foam art beside a golden croissant on a wooden table">
+        </div>
+        <div class="signup-panel">
+          <p class="offer-tag">Welcome week · January 11–17, 2027</p>
+          <h3>One email.<br>One very good evening.</h3>
+          <p>Claim your welcome offer by January 10. We’ll send the details so you can book when you’re ready.</p>
+          <form id="coffee-form" method="post" aria-describedby="privacy-note">
+            <label for="email">Email address <span class="required">(required)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+            <input type="hidden" name="_subject" value="After Hours Café — first-booking coffee offer">
+            <input type="hidden" name="campaign" value="Welcome week: January 11–17, 2027">
+            <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <button class="button" type="submit">Get my free coffee <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <p class="privacy-note" id="privacy-note">Your email is only used to respond to this offer request. No newsletter signup.</p>
+            <noscript><p>Please enable JavaScript to submit the form.</p></noscript>
+          </form>
+          <p class="offer-terms">One regular coffee per person with a first study-space booking during January 11–17, 2027. Claim by January 10, 2027. Subject to seat availability. No payment or booking needed to claim.</p>
+        </div>
+      </div>
+    </section>
+    <section class="faq section-padding" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div><p class="eyebrow">03 / Good to know</p><h2 id="faq-title">Before you<br>settle in.</h2></div>
+        <div class="questions">
+          <details><summary>How does the free coffee offer work?</summary><p>Submit your email by January 10 to request the offer details. Make your first study-space booking for January 11–17 and enjoy one regular coffee on us when you visit. Seats are subject to availability.</p></details>
+          <details><summary>Am I booking a seat right now?</summary><p>No. This form only requests the welcome offer. You can decide on your date and space later. There is no payment or booking commitment today.</p></details>
+          <details><summary>Do I have to be a student?</summary><p>Everyone is welcome. Bring your laptop, your book, or just yourself. Choose a solo nook, a shared table, or a quiet corner.</p></details>
+          <details><summary>What happens to my email?</summary><p>It is sent to the café’s offer inbox through Formspree so the team can respond to your request. You are not subscribed to a newsletter. This is a fictional café created for a student assignment.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#"><img src="assets/moon.svg" width="28" height="28" alt="">after hours</a><p class="footer-tagline">For the ones who aren’t quite done yet.</p></div>
+        <div><p class="eyebrow">Find your way here</p><address>18 Lantern Lane<br>Toronto, Ontario</address></div>
+        <div><p class="eyebrow">The lights are on</p><p>Every day<br>4 PM – 2 AM</p></div>
+      </div>
+      <p class="copyright">© 2026 After Hours Café · Student project · Fictional café and promotional offer</p>
+    </div>
+  </footer>
+</body>
+</html>
