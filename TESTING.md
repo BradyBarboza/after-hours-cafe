@@ -20,8 +20,12 @@ Checked locally on November 27, 2026.
 - Browser confirmed the unconfigured endpoint displays an error instead of a false success.
 - Isolated form-handler checks passed for successful API acceptance, rejected requests, network failure, an unsuccessful JSON result, and a missing endpoint. Request method and JSON Accept header checked. The input resets only after API success, and the submit button recovers.
 
-## Still required
+## Live deployment verification
 
-- Real endpoint is now configured in `js/config.js`. A submission from the local browser was accepted and its notification was confirmed in the recipient Gmail inbox. Repeat this test after publication.
-- Publish to GitHub Pages and repeat checks using the actual deployed URL.
-- If campaign dates change, update every instance in `index.html`.
+- Published at https://bradybarboza.github.io/after-hours-cafe/.
+- GitHub Pages build and deployment completed successfully.
+- All 23 project files are in https://github.com/BradyBarboza/after-hours-cafe.
+- Published page loaded its local photos, icons and fonts successfully.
+- Submitted the email-only form from the actual GitHub Pages site; the success message appeared.
+- Confirmed the corresponding Formspree notification in the recipient Gmail inbox. The notification identifies bradybarboza.github.io as the submission source.
+- The page and code are ready for the student's final review and submission of the live URL.

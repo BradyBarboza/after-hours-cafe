@@ -4,7 +4,11 @@ A responsive, single-page campaign based on the supplied Figma mockup and instru
 
 ## Current status
 
-The page is implemented and the real Formspree endpoint is connected. A browser submission was accepted by the API, and its notification was confirmed in the recipient Gmail inbox. GitHub Pages publication and a test from the live URL are still required before submission.
+The page is implemented and the real Formspree endpoint is connected. A browser submission was accepted by the API, and its notification was confirmed in the recipient Gmail inbox. Live site: https://bradybarboza.github.io/after-hours-cafe/
+
+Repository: https://github.com/BradyBarboza/after-hours-cafe
+
+GitHub Pages is deployed from `main` and `/(root)`. The published form was tested successfully, and its notification was confirmed in the recipient Gmail inbox. Submit the live site URL for Part 2.
 
 ## Open the page
 
@@ -68,7 +72,7 @@ The January 11–17, 2027 welcome week and January 10 claim deadline are **illus
 | Responsive | Grid/Flexbox with desktop, tablet and phone layouts; local browser checks completed |
 | Working form | Real endpoint connected; browser submission accepted |
 | JavaScript + API email delivery | Formspree POST integration connected; notification confirmed in recipient inbox |
-| GitHub Pages deployment | Static files prepared; repository access and deployment still needed |
+| GitHub Pages deployment | Published successfully; live page, assets and form delivery verified |
 | Readable code | Separate HTML/CSS/JS, descriptive classes, comments, no framework or build tooling |
 
 Before submission, confirm that empty/invalid email is rejected, a valid email reaches the recipient, a failed request shows an error, the button recovers, all CTAs reach the form, FAQ questions expand with mouse and keyboard, and there is no horizontal scrolling on a phone. Check at 320, 390, 768 and 1440 pixels wide. Check browser console and asset loading on the live site.
