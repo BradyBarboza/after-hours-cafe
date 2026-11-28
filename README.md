@@ -84,4 +84,3 @@ Before submission, confirm that empty/invalid email is rejected, a valid email r
 - [Formspree native fetch example](https://formspree.io/guides/netlify/): POST request with FormData and the JSON Accept header, adapted for the assignment.
 - [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site): deployment steps.
 - [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display): locally hosted Google Fonts; SIL Open Font License notices are included in `assets/`.
-- Implementation was created with Codex assistance. Review and understand the code, and disclose assistance as required by your course. The supplied brief requires citations for copied functional code.
