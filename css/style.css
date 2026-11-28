@@ -1,0 +1,146 @@
+/* Local fonts keep the page independent of Google Fonts at runtime. */
+@font-face { font-family: "DM Sans"; src: url("../assets/dm-sans.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../assets/dm-sans-bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "DM Serif Display"; src: url("../assets/dm-serif.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+/* Colours and spacing shared across the page. */
+:root { --ink: #241b17; --cream: #f6f0e5; --paper: #fffcf6; --orange: #ca693e; --peach: #e8a47d; --muted: #6f6259; --line: #d8cdbd; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: "DM Sans", Arial, sans-serif; line-height: 1.6; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; line-height: 1.06; }
+h1 { font-size: clamp(64px, 7vw, 100px); letter-spacing: -2px; }
+h2 { font-size: clamp(36px, 4.2vw, 58px); letter-spacing: -1px; }
+h3 { font-size: 30px; }
+img { max-width: 100%; }
+a { color: inherit; }
+button, input { font: inherit; }
+.container { width: min(1280px, calc(100% - 112px)); margin-inline: auto; }
+.section-padding { padding-block: 78px; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.65px; text-transform: uppercase; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 22px; min-height: 54px; padding: 15px 24px; border: 0; border-radius: 4px; background: var(--orange); color: var(--ink); font-size: 14px; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .2s; }
+.button:hover { background: var(--peach); }
+.button:disabled { cursor: wait; opacity: .7; }
+:focus-visible { outline: 3px solid #a6441d; outline-offset: 5px; }
+.hero :focus-visible, .site-header :focus-visible, .site-footer :focus-visible { outline-color: var(--peach); }
+.skip-link { position: absolute; top: -100px; left: 16px; z-index: 5; padding: 12px; background: var(--paper); }
+.skip-link:focus { top: 12px; }
+
+/* Header and first screen. */
+.site-header, .hero, .site-footer { background: var(--ink); color: var(--cream); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 106px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 34px "DM Serif Display", Georgia, serif; text-decoration: none; white-space: nowrap; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1.08fr; align-items: center; gap: 64px; padding-top: 32px; padding-bottom: 60px; }
+.hero .eyebrow, .opening-hours { color: var(--peach); }
+.hero h1 { margin-top: 22px; }
+.hero-description { margin-top: 24px; font-size: 17px; }
+.offer-line { margin-top: 24px; color: var(--peach); font: 30px "DM Serif Display", Georgia, serif; }
+.offer-description { max-width: 420px; margin-top: 8px; font-size: 15px; }
+.hero .button { margin-top: 24px; }
+.small-note { margin-top: 10px; font-size: 12px; color: #d8cdbd; }
+.opening-hours { display: flex; align-items: center; gap: 10px; margin-top: 24px; font-size: 13px; }
+.hero-image > img { display: block; width: 100%; height: 555px; object-fit: cover; border-radius: 300px 300px 6px 6px; }
+.hero-image figcaption { margin-top: 14px; }
+
+/* Simple grid layouts collapse on smaller screens. */
+.benefits { padding-block: 29px; background: var(--orange); }
+.benefits-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.benefit { display: flex; align-items: center; gap: 16px; }
+.benefit strong, .benefit span { display: block; }
+.benefit strong { font-size: 15px; }
+.benefit span { font-size: 13px; }
+.space .eyebrow, .faq .eyebrow { color: var(--muted); }
+.section-intro { display: flex; align-items: center; justify-content: space-between; gap: 48px; margin-top: 28px; margin-bottom: 36px; }
+.section-intro > p { max-width: 420px; color: var(--muted); }
+.space-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.space-card { padding: 28px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+.card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 22px; }
+.card-top span { color: var(--muted); font-size: 11px; font-weight: 700; }
+.space-card > p { margin-top: 18px; color: var(--muted); font-size: 15px; }
+.space-card .card-detail { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 10px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; }
+
+/* Campaign offer and email form. */
+.claim { background: var(--ink); color: var(--cream); scroll-margin-top: 24px; }
+.claim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+.claim .eyebrow { color: var(--peach); }
+.claim h2 { margin-top: 24px; font-size: clamp(36px, 4vw, 54px); }
+.claim-copy > p:not(.eyebrow) { margin-top: 22px; max-width: 480px; }
+.coffee-image { display: block; width: 100%; height: 240px; object-fit: cover; margin-top: 28px; border-radius: 5px; }
+.signup-panel { padding: 36px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+.offer-tag { display: inline-block; padding: 6px 10px; background: #f1ddcf; color: #73391f; font-size: 11px; font-weight: 700; }
+.signup-panel h3 { font-size: 38px; margin-top: 20px; }
+.signup-panel > p:not(.offer-tag) { margin-top: 18px; color: var(--muted); font-size: 14px; }
+form { margin-top: 24px; }
+label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 700; }
+.required { font-size: 12px; font-weight: 400; color: var(--muted); }
+input[type="email"] { width: 100%; min-height: 52px; padding: 12px 14px; color: var(--ink); background: var(--paper); border: 1px solid #978779; border-radius: 4px; }
+form .button { width: 100%; margin-top: 16px; }
+.privacy-note { margin-top: 14px; font-size: 12px; color: var(--muted); }
+.signup-panel .offer-terms { padding-top: 18px; border-top: 1px solid var(--line); font-size: 11px !important; }
+.form-status:not(:empty) { margin-top: 16px; padding: 12px; border-radius: 4px; font-size: 14px; }
+.form-status.success { background: #e6efe4; color: #28412b; }
+.form-status.error { background: #f8e4dc; color: #7b281a; }
+.honeypot { display: none; }
+
+/* Native details elements work with a keyboard and without JavaScript. */
+.faq { background: var(--paper); }
+.faq-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; }
+.faq h2 { margin-top: 24px; }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 22px 6px; font-size: 16px; font-weight: 700; }
+details:first-child summary { padding-top: 0; }
+details p { padding: 0 6px 22px; color: var(--muted); font-size: 14px; }
+.site-footer { padding-top: 56px; }
+.footer-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr; gap: 40px; }
+.footer-grid .eyebrow { color: var(--peach); margin-bottom: 12px; }
+.footer-tagline { color: var(--peach); font-size: 14px; margin-top: 12px; }
+address { font-style: normal; }
+.copyright { margin-top: 34px; padding-block: 24px; border-top: 1px solid #53443a; color: var(--peach); font-size: 11px; }
+
+@media (max-width: 1000px) {
+  .container { width: calc(100% - 64px); }
+  .hero-grid { gap: 32px; }
+  .hero-image > img { height: 490px; }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .space-grid { gap: 16px; }
+  .space-card { padding: 22px; }
+  .claim-grid, .faq-grid { gap: 36px; }
+  .signup-panel { padding: 28px; }
+}
+@media (max-width: 760px) {
+  .container { width: calc(100% - 40px); }
+  .section-padding { padding-block: 52px; }
+  .brand { font-size: 27px; gap: 7px; }
+  .header-inner { min-height: 88px; gap: 12px; }
+  .button-small { min-height: 44px; padding: 11px 12px; gap: 8px; font-size: 11px; white-space: nowrap; }
+  .hero-grid, .claim-grid, .faq-grid { grid-template-columns: 1fr; }
+  .hero-grid { padding-top: 26px; gap: 36px; }
+  .hero-image > img { height: auto; aspect-ratio: 648 / 555; }
+  .hero-description { font-size: 16px; }
+  .section-intro { display: block; }
+  .section-intro > p { margin-top: 22px; }
+  .space-grid { grid-template-columns: 1fr; }
+  .space-card { padding: 26px; }
+  .space-card h3 { font-size: 29px; }
+  .claim-grid { gap: 32px; }
+  .coffee-image { height: auto; aspect-ratio: 530 / 310; }
+  .signup-panel { padding: 26px; }
+  .signup-panel h3 { font-size: 34px; }
+  .faq-grid { gap: 30px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .footer-grid > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 380px) {
+  .header-inner { flex-direction: column; align-items: stretch; padding-block: 18px; gap: 14px; }
+  h1 { font-size: 56px; }
+  .brand { font-size: 23px; }
+  .brand img { width: 23px; height: 23px; }
+  .button-small { padding-inline: 10px; gap: 6px; font-size: 11px; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .signup-panel { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
